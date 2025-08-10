@@ -1,0 +1,9 @@
+LXI H, 0x8100
+
+MOV A, M
+INX H
+ADD M
+INX H
+MOV M, A
+
+HLT
